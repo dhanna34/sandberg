@@ -1,0 +1,31 @@
+header{
+    background-color: #0A1428;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+}
+img{
+    width: 100px;
+    height: auto;
+    border-radius: 5px
+}
+body{
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    text-align: center;
+    background-image: url("images/Space.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #0A1428;
+}
+
+section{
+    margin: 20px;
+    padding: 20px;
+    border: 1px dotted white;
+    border-radius: 10px;
+    background-color: #1A1A2E;
+}
